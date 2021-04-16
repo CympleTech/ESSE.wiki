@@ -4,7 +4,7 @@ ESSE（Encrypted Symmetrical Session Engine 加密对称会话引擎），一款
 ## 为什么需要 ESSE
 当前，我们在使用由互联网公司提供的网络服务来管理自有数据时会出现这样的情况，即便是两台本地设备之间的数据备份操作，依然需要将数据完整地上传至互联网公司提供的服务器端转再下载至本地的目标设备。
 
-![what-is-esse-image-1](https://cympletech.com/statics/what-is-esse-image-1.png)
+![what-is-esse-image-1](https://cympletech.com/statics/what-is-esse-image-1.jpg)
 
 出现这样情况的主要原因在于这些公司提供的服务是中心化的，任意两台设备之间的通信必须要经过中心节点，这样的中心化的服务模式虽然一定程度上满足了很多个人、家庭和中小企业用户当前的需求，但同时也存在着之前提到的局限性以及一些隐患：
 - 数据安全隐患  
@@ -16,15 +16,15 @@ ESSE（Encrypted Symmetrical Session Engine 加密对称会话引擎），一款
 
 世界正变得越来越以“数据”为驱动，越来越多的用户开始意识到“数据中蕴含着巨大价值”，也变得更加关注自己的数据隐私权，数据所有权仅只归属于互联网公司的现状需要得到改变。一方面，作为既得利益方，互联网公司们并不会主动做出让步和改变，另一方面，推动改变的力量正在酝酿并逐渐壮大。
 
-![what-is-esse-image-2](https://cympletech.com/statics/what-is-esse-image-2.png)
+![what-is-esse-image-2](https://cympletech.com/statics/what-is-esse-image-2.jpg)
 
 新世纪以来，随着现代密码学的飞速发展，一批基于现代密码学的去中心化的技术产品为很多领域带来了新的可能，有的通过点对点（Peer to Peer）方式进行文件共享，有的通过去中心化的公开帐本为货币和资产的数字化提供了新的思路,而Git无疑是这众多产品中最具启发意义的。
 
-![what-is-esse-image-3](https://cympletech.com/statics/what-is-esse-image-3.png)
+![what-is-esse-image-3](https://cympletech.com/statics/what-is-esse-image-3.jpg)
 
 作为当前广泛使用的代码版本控制系统，Git的主要设计目标之一是灵活性。在多数情况下，技术团队可以选用一台中心服务器来作为共享的中心节点，所有人都围绕着这个中心节点进行工作；相对的松散节点之间可以通过点对点的互操作；而在一些特定的工作流设计中，用户甚至可以完全按照自己的需要来定制整个工作流。
 
-![what-is-esse-image-4](https://cympletech.com/statics/what-is-esse-image-4.png)
+![what-is-esse-image-4](https://cympletech.com/statics/what-is-esse-image-4.jpg)
 
 Git之所以能够支持各种非线性开发工作流程，很大程度上是得益于Git的分布式系统中的各节点相互平等，互为服务器和客户端的对等设计。或者说，Git通过更高级的抽象带来了更好的灵活性。
 
