@@ -9,9 +9,11 @@ At present, when we use the network services provided by those Internet companie
 The main reason for this situation is that the services provided by these companies are centralized, and the communication between any two nodes must pass through the central node.  Although such kind of centralized service model satisfies the current needs of many individuals, families and small businesses  to a certain extent, it also has the limitations as mentioned earlier and some risks:
 
 - Data Security Risks
+
 When data are transferred over the Internet, it may be subject to potential surveillance and censorship, which will infringe on privacy or disclose trade secrets, and the data stored on the vendor’s servers may also be subject to attack or abuse.
 
 - Service Availability Risks
+
 Server maintenance, network or server attack or lack of Internet connection, etc. can cause users to temporarily unable to use the service, and more seriously, as users, we will never know when the companies will permanently shut down those services we are using due to various reasons such as strategic adjustments or commercial interests or others.
 
 Current Internet services, whether it is e-commerce, social networking or instant messaging, etc., have adopted a centralized technology model. In fact, as long as we choose to use these services, whether it’s free or charged, we are already in a weak and passive position. In the past few decades, Internet companies, as vendors of information channels, have provided various centralized network services to store and occupy a large amount of user data, but users who are producers and consumers of data cannot authentically own their data.
