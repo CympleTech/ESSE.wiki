@@ -48,4 +48,6 @@ Mainly responsible for building stable peer-to-peer connections and encrypting a
 #### Multi-identity system
 In today's multi-device, multi-system digital life, we all have multiple identities. ESSE allows users to use multiple identities at the same time and isolate each other for privacy protection. This part of the implementation is based primarily on TDN's technical architecture. Each identity as an individual shard, within the same shard, events on different devices are sorted by consensus. From a single device perspective, multiple identities (shards) within the device are bundled together as one layer to interact with external devices(layers).
 
-If the world is going to have any of the things most of us value -- like privacy right -- we are going to have to put it there ourselves. Because, otherwise, those things wouldn't exist. To protect our digital privacy, by owning our data authentically.
+If the world is going to have any of the things most of us value -- like privacy right -- we are going to have to put it there ourselves. Because, otherwise, those things wouldn't exist. 
+
+To protect our digital privacy, by owning our data authentically.
