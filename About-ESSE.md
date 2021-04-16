@@ -4,7 +4,7 @@ ESSE (Encrypted Symmetrical Session Engine) An open source encrypted peer-to-pee
 ## Why
 At present, when we use the network services provided by those Internet companies to manage our own data, such a situation occurs, even if it is a data backup operation between two local devices, the data still need to be completely uploaded to the server-side owned by the Internet companies and then downloaded to the local target device. 
 
-![What-is-esse-image-1](https://cympletech.com/statics/what-is-esse-image-1.png)
+![What-is-esse-image-1](https://cympletech.com/statics/what-is-esse-image-1.jpg)
 
 The main reason for this situation is that the services provided by these companies are centralized, and the communication between any two nodes must pass through the central node.  Although such kind of centralized service model satisfies the current needs of many individuals, families and small businesses  to a certain extent, it also has the limitations as mentioned earlier and some risks:
 
@@ -18,15 +18,15 @@ Current Internet services, whether it is e-commerce, social networking or instan
 
 World is becoming more and more “data-driven”, more and more users are beginning to realize that "data contains great value" and become more concerned about their right to data privacy. The status quo that data ownership “only” belongs to Internet companies needs to be changed. On the one hand, Internet companies, as vested interests, will not take the initiative to make concessions and changes, and on the other hand, the forces driving change are brewing and growing.
 
-![What-is-esse-image-2](https://cympletech.com/statics/what-is-esse-image-2.png)
+![What-is-esse-image-2](https://cympletech.com/statics/what-is-esse-image-2.jpg)
 
 As the new century unfolds, modern cryptography has developed rapidly. A number of decentralized technology products based on modern cryptography have brought new possibilities in many fields. Some use peer-to-peer technology for file sharing, others use decentralized public ledgers to provide new ideas for digital currencies and assets, and Git is undoubtedly the most enlightening of the many products.
 
-![What-is-esse-image-3](https://cympletech.com/statics/what-is-esse-image-3.png)
+![What-is-esse-image-3](https://cympletech.com/statics/what-is-esse-image-3.jpg)
 
 As a currently widely used source code management system, one of Git's key design objectives is flexibility. In most cases, the team can pick a server as the shared central node, and everyone works around this central node. In the case of relatively discrete nodes, nodes can still be interoperable in pairs. And in some specific workflow designs, users can mix and match aspects from different workflows to suit specific needs.
 
-![What-is-esse-image-4](https://cympletech.com/statics/what-is-esse-image-4.png)
+![What-is-esse-image-4](https://cympletech.com/statics/what-is-esse-image-4.jpg)
 
 Git support for various kinds of non-linear development workflows, largely due to the symmetrical design of Git's distributed systems, which is the equivalent design of servers and clients. In other words, a higher level of abstraction brings greater flexibility.
 
