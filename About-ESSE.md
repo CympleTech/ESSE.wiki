@@ -50,6 +50,6 @@ In today's multi-device, multi-system digital life, we all have multiple identit
 
 
 ## Conclusion
-Our world is undergoing some profound changes, some of which are positives, but there are also negatives. If the world is going to have any of the things most of us value -- like privacy right -- we are going to have to put it there ourselves. Because otherwise, those things wouldn't exist. 
+Our world is undergoing some profound changes, some of which are positives, but there are also negatives. If the world is going to have any of the things most of us value -- like privacy rights -- we are going to have to put it there ourselves. Because otherwise, those things wouldn't exist. 
 
 To protect our digital privacy, by owning our data authentically.
