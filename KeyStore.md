@@ -1,1 +1,1 @@
-![Keystore](esse_keystore_1.jpg)
+![Keystore](https://cympletech.com/screenshots/esse_keystore_1.jpg)
