@@ -10,7 +10,7 @@ Welcome to the ESSE wiki!
 
 ### Documents
 - Architecture
-- KeyStore
+- [KeyStore](https://github.com/CympleTech/esse/wiki/KeyStore)
 - P2P Network
 - Distributed Identity
 - Distributed Devices
